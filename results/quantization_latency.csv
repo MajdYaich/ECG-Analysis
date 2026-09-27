@@ -1,0 +1,6 @@
+format,ptb_record_ms,ptb_inter_ms,mit_intra_ms
+FP32,0.435,0.438,0.701
+FP16,0.43,0.441,0.645
+Dynamic INT8,0.527,0.494,0.695
+Mixed INT8,0.809,0.793,1.061
+Strict INT8,0.809,0.79,1.062

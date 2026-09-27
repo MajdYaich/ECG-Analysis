@@ -1,0 +1,41 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+
+# Raw ECG datasets and PhysioNet records
+data/
+datasets/
+raw_data/
+*.dat
+*.hea
+*.atr
+*.xyz
+
+# Models, checkpoints and generated archives
+checkpoints/
+models/
+artifacts/
+*.h5
+*.keras
+*.tflite
+*.zip
+*.npz
+
+# Kaggle and generated run state
+kaggle.json
+working/
+outputs/
+runs/
+*_DIAGNOSTIC/
+*_RESULTATS/
+*_COMPLETE/
+
+# Local tools
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

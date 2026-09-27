@@ -1,0 +1,6 @@
+format,ptb_kib,ptb_reduction_pct,mit_kib,mit_reduction_pct
+FP32,736.84,0.0,743.42,0.0
+FP16,396.86,46.14,431.29,41.99
+Dynamic INT8,251.01,65.93,307.48,58.64
+Mixed INT8,275.52,62.61,349.43,53.0
+Strict INT8,275.27,62.64,349.11,53.04

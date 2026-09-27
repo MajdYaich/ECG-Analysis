@@ -1,0 +1,4 @@
+artifact,type,size_bytes,sha256,repository_policy,description
+01_PTBXL_INTRA_20260911_081759_COMPLETE.zip,training archive,23772202,6caab86f3af4597670e75559b82bc2e4c334ac091c434ee5f7f49e9d0c76c4b5,excluded from Git,PTB-XL record-wise five-fold training archive
+02_PTBXL_INTER_20260911_101446_COMPLETE.zip,training archive,33326845,d5314c895e4a2f2bf4b4a6abc0a2f0233abe8647ecf71e0fe3a02dd8833cd62f,excluded from Git,PTB-XL official inter-patient five-fold training archive
+03_MITBIH_INTRA_A3_20260912_085305_COMPLETE.zip,training archive,19666163,8707601e12a058d8bec89be6acf995a19e0e83fd813f03d0da3caf3856a90e3d,excluded from Git,MIT-BIH selected A3 intra-patient training archive

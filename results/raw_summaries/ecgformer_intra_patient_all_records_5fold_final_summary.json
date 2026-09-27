@@ -1,0 +1,82 @@
+{
+  "protocol": "intra_patient_all_records",
+  "task": "PTB-XL five-superclass multilabel classification",
+  "sampling_rate_hz": 100,
+  "n_loaded_retained_records": 21429,
+  "n_loaded_patients": 18636,
+  "n_cv_records": 21429,
+  "n_cv_patients": 18636,
+  "n_folds": 5,
+  "max_epochs_per_fold": 100,
+  "early_stopping_patience": 100,
+  "fold_seeds": [
+    42,
+    123,
+    2024,
+    7,
+    99
+  ],
+  "loss": "binary cross-entropy",
+  "augmentation": "standard",
+  "oversampling": {
+    "cap_ratio": 0.7,
+    "minimum_multiplier": 1.3
+  },
+  "oof_metrics": {
+    "f1_macro": 0.7019575899264285,
+    "f1_micro": 0.7350787132101301,
+    "exact_match_accuracy": 0.5431891362172756,
+    "hamming_loss": 0.14449577675113165,
+    "f1_per_class": {
+      "NORM": 0.8446030868231864,
+      "MI": 0.6794338051623647,
+      "STTC": 0.7108308861634134,
+      "CD": 0.6920992286845945,
+      "HYP": 0.582820942798584
+    },
+    "auroc_per_class": {
+      "NORM": 0.9358835206786804,
+      "MI": 0.8870839357532584,
+      "STTC": 0.9115741276047399,
+      "CD": 0.8904324157695317,
+      "HYP": 0.8936146114643062
+    },
+    "auprc_per_class": {
+      "NORM": 0.9134675095063457,
+      "MI": 0.7521549499138949,
+      "STTC": 0.7756440101386826,
+      "CD": 0.7875165576024334,
+      "HYP": 0.6333490329084588
+    },
+    "auroc_macro": 0.9037177222541033,
+    "auprc_macro": 0.7724264120139631
+  },
+  "patient_cluster_bootstrap_95ci": {
+    "f1_macro_95ci": [
+      0.6966249039055316,
+      0.7073637606764107
+    ],
+    "auroc_macro_95ci": [
+      0.9010486954201938,
+      0.9063631940367629
+    ],
+    "auprc_macro_95ci": [
+      0.7661191917209,
+      0.778788288457032
+    ]
+  },
+  "fold_metric_mean": {
+    "test_macro_f1": 0.7016599547625288,
+    "test_micro_f1": 0.735072930170484,
+    "test_macro_auroc": 0.9038532940676836,
+    "test_macro_auprc": 0.7727669219689721
+  },
+  "fold_metric_std": {
+    "test_macro_f1": 0.005726256266232475,
+    "test_micro_f1": 0.0048016437102249634,
+    "test_macro_auroc": 0.00291282001549484,
+    "test_macro_auprc": 0.004705580922245853
+  },
+  "curves_directory": "/kaggle/working/01_PTBXL_INTRA_20260911_081759/ecgformer_final_5fold_curves",
+  "models_directory": "/kaggle/working/01_PTBXL_INTRA_20260911_081759/ecgformer_final_5fold_models"
+}

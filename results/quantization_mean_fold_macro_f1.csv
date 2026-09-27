@@ -1,0 +1,6 @@
+format,ptb_record_mean_pct,ptb_record_std,ptb_inter_mean_pct,ptb_inter_std,mit_intra_mean_pct,mit_intra_std
+FP32,70.166,0.573,70.189,0.327,93.441,0.669
+FP16,70.155,0.583,70.191,0.327,93.437,0.67
+Dynamic INT8,70.112,0.585,70.19,0.317,93.441,0.754
+Mixed INT8,69.358,0.67,69.708,0.485,77.81,22.776
+Strict INT8,69.359,0.669,69.709,0.484,77.81,22.776

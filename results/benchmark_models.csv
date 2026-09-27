@@ -1,0 +1,7 @@
+candidate,macro_f1,parameters,fp32_estimate_kib,observation
+RNN1D BiLSTM,0.733,174277,681,Highest corrected Macro-F1
+xResNet1D,0.726,3867141,15106,Competitive but very large
+CNN1D,0.723,224901,879,Good accuracy-size balance
+MobileNetV2-1D,0.702,570469,2228,Corrected training result
+EfficientLite0-1D,0.698,571589,2232,Competitive lightweight architecture
+TinyECG-CNN6,0.641,415717,1623,Lowest score; above the original size target

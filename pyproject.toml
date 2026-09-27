@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecgformer-embedded-portfolio"
+version = "1.0.0"
+description = "Patient-aware ECGformer experiments and TensorFlow Lite post-training quantization"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+authors = [{name = "Majd Yaich", email = "majdyaich@yahoo.com"}]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

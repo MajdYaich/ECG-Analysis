@@ -1,0 +1,9 @@
+{
+  "protocol": "intra_patient_stratified_record_5fold",
+  "phase": "progressive",
+  "number_of_models": 1,
+  "number_of_trainings": 5,
+  "total_duration_seconds": 5851.988726139069,
+  "comparison_with_inter": null,
+  "scientific_warning": "Même patient et même enregistrement dans train/validation/test par définition. La fraction de tests ayant un battement voisin dans le train est exportée afin de quantifier l'optimisme potentiel. Ce protocole ne remplace pas l'inter-patient."
+}

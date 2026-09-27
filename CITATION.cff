@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this portfolio or its methodology, please cite it using this metadata."
+title: "Deep Learning-Based ECG Analysis for Embedded Applications"
+type: software
+authors:
+  - family-names: Yaich
+    given-names: Majd
+    email: majdyaich@yahoo.com
+affiliation: "ENET'COM, University of Sfax"
+version: 1.0.0
+date-released: 2026-09-26
+keywords:
+  - electrocardiography
+  - deep learning
+  - transformers
+  - TensorFlow Lite
+  - post-training quantization
+  - embedded systems
+license: LicenseRef-Academic-Portfolio
